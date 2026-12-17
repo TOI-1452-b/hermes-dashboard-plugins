@@ -162,7 +162,7 @@ const WIDGETS = [
   { id: 'gateway', icon: 'radio-tower', Value: GatewayValue },
   { id: 'model', icon: 'sparkle', Value: ModelValue },
   { id: 'profile', icon: 'account', Value: ProfileValue },
-  { id: 'agent', icon: 'pulse', Value: AgentValue },
+  { id: 'agent', icon: 'robot', Value: AgentValue },
   { id: 'session', icon: 'comment-discussion', Value: SessionValue },
   { id: 'usage', icon: 'graph', Value: UsageValue },
   { id: 'workspace', icon: 'folder', Value: WorkspaceValue },
