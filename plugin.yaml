@@ -1,5 +1,8 @@
 name: hermes-dashboard
 label: Dashboard
-version: "0.1.0"
-description: "Adds a Dashboard page to the Hermes desktop app's sidebar navigation."
+version: "0.2.0"
+description: "Adds a Dashboard page to the Hermes desktop app's sidebar navigation, with a News Feed of article links delivered by your agents."
 author: "TOI-1452-b"
+provides_tools:
+  - news_feed_sources
+  - news_feed_add

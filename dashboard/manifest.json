@@ -1,0 +1,9 @@
+{
+  "name": "hermes-dashboard",
+  "label": "Dashboard",
+  "description": "News Feed API for the Hermes Dashboard plugin",
+  "version": "0.2.0",
+  "icon": "LayoutDashboard",
+  "tab": {"hidden": true},
+  "api": "plugin_api.py"
+}
