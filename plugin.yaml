@@ -1,0 +1,5 @@
+name: hermes-dashboard
+label: Dashboard
+version: "0.1.0"
+description: "Adds a Dashboard page to the Hermes desktop app's sidebar navigation."
+author: "TOI-1452-b"
